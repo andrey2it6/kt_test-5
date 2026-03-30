@@ -1,0 +1,49 @@
+'POST https://petstore.swagger.io/v2/user'
+200
+'OK'
+{'code': 200, 'message': '883391584', 'type': 'unknown'}
+'**********'
+'GET https://petstore.swagger.io/v2/user/student_user_883391584'
+200
+'OK'
+{'email': 'student_user_883391584@example.com',
+ 'firstName': 'Test',
+ 'id': 883391584,
+ 'lastName': 'User',
+ 'password': 'password123',
+ 'phone': '+79999999999',
+ 'userStatus': 1,
+ 'username': 'student_user_883391584'}
+'**********'
+'PUT https://petstore.swagger.io/v2/user/student_user_883391584'
+200
+'OK'
+{'code': 200, 'message': '883391584', 'type': 'unknown'}
+'**********'
+'GET https://petstore.swagger.io/v2/user/student_user_883391584'
+200
+'OK'
+{'email': 'updated_student_user_883391584@example.com',
+ 'firstName': 'Updated',
+ 'id': 883391584,
+ 'lastName': 'User',
+ 'password': 'password123',
+ 'phone': '+79999999999',
+ 'userStatus': 1,
+ 'username': 'student_user_883391584'}
+'**********'
+'DELETE https://petstore.swagger.io/v2/user/student_user_883391584'
+200
+'OK'
+{'code': 200, 'message': 'student_user_883391584', 'type': 'unknown'}
+'**********'
+'GET https://petstore.swagger.io/v2/user/student_user_883391584'
+404
+'Not Found'
+{'code': 1, 'message': 'User not found', 'type': 'error'}
+'**********'
+'DELETE https://petstore.swagger.io/v2/user/student_user_883391584'
+404
+'Not Found'
+''
+'**********'

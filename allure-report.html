@@ -1,0 +1,51 @@
+
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <title>Allure Single File Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f7f7fb; color: #222; }
+    .stats { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:24px; }
+    .stat, .card { background:white; border-radius:12px; padding:16px; box-shadow:0 1px 6px rgba(0,0,0,0.08); }
+    .card { margin-bottom:18px; }
+    .passed { border-left: 6px solid #18a058; }
+    .failed, .broken { border-left: 6px solid #d03050; }
+    .skipped { border-left: 6px solid #f0a020; }
+    pre { white-space: pre-wrap; word-break: break-word; background:#f4f4f8; padding:12px; border-radius:8px; }
+  </style>
+</head>
+<body>
+  <h1>Allure results — single file view</h1>
+  <div class='stats'>
+    <div class='stat'><b>Total:</b> 2</div>
+    <div class='stat'><b>Passed:</b> 0</div>
+    <div class='stat'><b>Failed:</b> 0</div>
+    <div class='stat'><b>Broken:</b> 2</div>
+    <div class='stat'><b>Skipped:</b> 0</div>
+  </div>
+  
+        <section class='card broken'>
+          <h2>Read inventory, create order, read order and delete order</h2>
+          <p><b>Status:</b> broken</p>
+          <p><b>Full name:</b> tests.test_store_api.TestStoreApi#test_store_requests</p>
+          <p><b>Labels:</b> critical, Store inventory and order lifecycle, Petstore API, Store</p>
+          <h3>Steps</h3>
+          <ul><li><strong>Read inventory through GET /store/inventory</strong> — broken</li></ul>
+          <h3>Attachments</h3>
+          <p>No attachments</p>
+        </section>
+        
+        <section class='card broken'>
+          <h2>Create, read, update and delete a user</h2>
+          <p><b>Status:</b> broken</p>
+          <p><b>Full name:</b> tests.test_user_api.TestUserApi#test_user_crud</p>
+          <p><b>Labels:</b> critical, Petstore API, CRUD for user, User</p>
+          <h3>Steps</h3>
+          <ul><li><strong>Create user through POST /user</strong> — broken</li></ul>
+          <h3>Attachments</h3>
+          <p>No attachments</p>
+        </section>
+        
+</body>
+</html>

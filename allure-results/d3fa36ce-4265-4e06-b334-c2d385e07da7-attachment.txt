@@ -1,0 +1,57 @@
+'GET https://petstore.swagger.io/v2/store/inventory'
+200
+'OK'
+{'Available': 1,
+ 'Disponivel': 1,
+ 'Not Available': 2,
+ 'Punching !!!': 1,
+ 'alive': 1,
+ 'available': 423,
+ 'availble': 2,
+ 'invalid': 1,
+ 'invalid_status': 13,
+ 'pending': 47,
+ 'placed': 1,
+ 'sold': 188,
+ 'special': 1,
+ 'string': 280,
+ 'totvs': 6,
+ 'vendu': 1,
+ 'готов': 1,
+ 'супер': 1}
+'**********'
+'POST https://petstore.swagger.io/v2/store/order'
+200
+'OK'
+{'complete': False,
+ 'id': 883386682,
+ 'petId': 1,
+ 'quantity': 1,
+ 'shipDate': '2026-03-30T10:00:00.000+0000',
+ 'status': 'placed'}
+'**********'
+'GET https://petstore.swagger.io/v2/store/order/883386682'
+200
+'OK'
+{'complete': False,
+ 'id': 883386682,
+ 'petId': 1,
+ 'quantity': 1,
+ 'shipDate': '2026-03-30T10:00:00.000+0000',
+ 'status': 'placed'}
+'**********'
+'DELETE https://petstore.swagger.io/v2/store/order/883386682'
+200
+'OK'
+{'code': 200, 'message': '883386682', 'type': 'unknown'}
+'**********'
+'GET https://petstore.swagger.io/v2/store/order/883386682'
+404
+'Not Found'
+{'code': 1, 'message': 'Order not found', 'type': 'error'}
+'**********'
+'DELETE https://petstore.swagger.io/v2/store/order/883386682'
+404
+'Not Found'
+{'code': 404, 'message': 'Order Not Found', 'type': 'unknown'}
+'**********'
